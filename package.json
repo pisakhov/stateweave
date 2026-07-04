@@ -44,7 +44,8 @@
     "docs:dev": "cd docs && npx --yes mintlify@latest dev --no-open",
     "eval": "tsx src/evals/runEval.ts",
     "test": "vitest run",
-    "prepublishOnly": "pnpm test && pnpm build"
+    "prepublishOnly": "pnpm test && pnpm build",
+    "repo:protect": "node scripts/protect-main.mjs"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
